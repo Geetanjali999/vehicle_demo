@@ -5,6 +5,7 @@ class VehicleManager
 {
 public:
     void displaySpeed();
+    void displayTemperature();
 };
 
 #endif
